@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "323198500601",
+    "firebase_url": "https://maria-71981-default-rtdb.firebaseio.com",
+    "project_id": "maria-71981",
+    "storage_bucket": "maria-71981.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:323198500601:android:629d9bcc8f70bcfe42ec28",
+        "android_client_info": {
+          "package_name": "com.example.maria"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzKUM8f0BdUfVXrfFt7GpB7yAV5dB2K5A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:323198500601:android:5cb27a7c5f51378042ec28",
+        "android_client_info": {
+          "package_name": "com.example.sumandafrah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzKUM8f0BdUfVXrfFt7GpB7yAV5dB2K5A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
